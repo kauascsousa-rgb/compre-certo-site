@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://comprecertoconsult.com.br/sitemap.xml
